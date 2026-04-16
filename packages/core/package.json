@@ -1,0 +1,40 @@
+{
+  "name": "@json-field/core",
+  "version": "0.1.0",
+  "description": "Type-safe, mode-aware field rendering protocol — shadcn + Tailwind + Zod",
+  "keywords": ["react", "form", "field", "shadcn", "tailwind", "zod", "schema"],
+  "license": "MIT",
+  "main":    "./dist/index.js",
+  "module":  "./dist/index.mjs",
+  "types":   "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types":   "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "dev":       "tsup src/index.ts --watch",
+    "build":     "tsup src/index.ts --format esm,cjs --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint":      "eslint src --ext .ts,.tsx"
+  },
+  "peerDependencies": {
+    "react":     ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "zod":  "^3.23.8",
+    "swr":  "^2.2.5",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4",
+    "date-fns": "^3.6.0"
+  },
+  "devDependencies": {
+    "@types/react":     "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript":       "^5.6.3",
+    "tsup":             "^8.3.5"
+  }
+}

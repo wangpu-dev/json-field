@@ -1,0 +1,17 @@
+{
+  "name": "json-field-monorepo",
+  "private": true,
+  "version": "0.0.1",
+  "description": "json-field monorepo — shadcn + Tailwind + Zod field rendering protocol",
+  "scripts": {
+    "dev":       "pnpm --filter @json-field/docs dev",
+    "build":     "pnpm --filter @json-field/core build && pnpm --filter @json-field/docs build",
+    "lint":      "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "clean":     "pnpm -r exec rm -rf dist .next node_modules"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  }
+}
